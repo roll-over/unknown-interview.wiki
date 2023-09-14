@@ -2,4 +2,4 @@
 * [Frontend](https://github.com/roll-over/unknown-interview/wiki/frontend)
 * [Backend](https://github.com/roll-over/unknown-interview/wiki/backend)
 * [Design](https://github.com/roll-over/unknown-interview/wiki/design)
-* [Plugins](https://github.com/Netflix/Hystrix/wiki/plugins)
+* [Plugins](https://github.com/roll-over/unknown-interview/wiki/plugins)
